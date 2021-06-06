@@ -6,18 +6,22 @@ The install packages can be retrieved from the [OpenSSL download page](https://w
 
 ## Paths
 
-This example assumes a directory called 'certification' within which OpenSSL will create a sub-folder called 'ca'.  The 'certification' folder will contain OpenSSL configuration files, certificate signing request (CSR) files and generated client certificates and private keys.  The 'ca' folder will contain the certificate database, last serial number file, the CA certificate and private key files and a sub-directory for generated client certificates.
+This example assumes a directory called **certification** within which OpenSSL will create a sub-folder called **ca**.  The **certification** folder will contain OpenSSL configuration files, certificate signing request (CSR) files and generated client certificates and private keys.  The **ca** folder will contain the certificate database, last serial number file, the CA certificate and private key files and a sub-directory for generated client certificates.
+
+The first step, then, is to create a folder somewhere called **certification**.  This folder should not be accessible from the internet.
 
 ## CA configuration file
 
-OpenSSL uses configuration files to define parameters and values for various actions.  Many values can be supplied on the command line but this example uses configuration files.  The [main configuration file](ca.conf) is for the CA itself.  Save the configuration in the page [ca.conf] into a file called 'ca.conf' within the 'certification' directory.
+OpenSSL uses configuration files to define parameters and values for various actions.  Many values can be supplied on the command line but this example uses configuration files.  The [main configuration file](ca.conf) is for the CA itself.  Save the configuration in the page [ca.conf](ca.conf) into a file called **ca.conf** within the 'certification' directory.
+
+The configuration file contains all the relevant information that will appear in the CA certificate.  In particular, it will contain information for the **distinguished name** and for the **Authorization Information Access** (AIA) which a client will use to find the end point able to verify a client certificate.
 
 ## Create a private key for the certificate authority
 
-All certificates, even self-signed certificates, are signed using a private key so the first task is to create one.  At a command line, change to the 'certification' folder and execute the command:
+All certificates, even self-signed certificates, are signed using a private key so the first task is to create one.  At a command line, change to the **certification** folder and execute the command:
 
 ```
 openssl req -new -newkey rsa:2048 -keyout ./ca/ca.key -out careq.csr -config ./ca.conf
 ```
 
-This command will create a private key in 'ca.key' and also create a CSR based on the values specified in the configuration file.
+This command will create a private key in a file called **ca.key**.  It will also create a CSR based on the values specified in the configuration file **ca.conf**.  All certificates need to be created from a CSR even the certificate for a CA.
