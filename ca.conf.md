@@ -8,7 +8,7 @@ emailAddress					= signing@example.com
 orgName						= Example Co
 aia_url						= $base_url/$ca.crt		# CA certificate URL
 crl_url						= $base_url/$ca.crl		# CRL distribution point
-ocsp_url					= http://ocsp.example.com	# OCSP responder URL
+ocsp_url					= http://example.com/ocsp	# OCSP responder URL
 
 [req]
 default_bits					= 2048
