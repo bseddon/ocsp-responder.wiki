@@ -1,3 +1,4 @@
+```
 # An amalgam taken from:
 #	https://www.aemcorp.com/managedservices/blog/creating-digital-certificates-using-openssl
 #	https://knowledge.digicert.com/quovadis/ssl-certificates/csr-generation/inserting-custom-oids-into-openssl.html
@@ -41,3 +42,4 @@ email						= $emailAddress
 basicConstraints                		= CA:FALSE
 keyUsage                       			= critical, nonRepudiation, digitalSignature, keyEncipherment
 extendedKeyUsage                		= critical, clientAuth
+```
