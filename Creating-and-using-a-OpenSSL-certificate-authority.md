@@ -43,3 +43,5 @@ This command will create the CA certificate called **ca.crt** using the private 
 The **database** file previously created in the **ca** directory will now have a record in it that records the time the CA certificate was created, it's serial number and its distinguished name.  The **database** file is just a text file so it can be reviewed using any text editor.
 
 The CA certificate is also saved into the **newcerts** directory using the serial number of the certificate as a its filename.  This underlines how important serial numbers are to the task of uniquely identifying a certificate.
+
+### Next up: create and revoke client certificates
