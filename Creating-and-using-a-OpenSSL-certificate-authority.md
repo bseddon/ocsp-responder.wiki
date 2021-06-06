@@ -40,7 +40,9 @@ openssl ca -create_serial -out ./ca/ca.crt -days 365 -keyfile ./ca/ca.key -selfs
 
 This command will create the CA certificate called **ca.crt** using the private key and CSR created by the previous command. The certificate will be stored in the **ca** directory.  OpenSSL will also create other files in the **ca* directory that help it with the generation and signing of client certificates.
 
-Note that this command uses the **ca** (first parameter).  The **ca** parameter tells OpenSSL to use the [ca] in the **ca.conf** configuration file.
+When its used, the command will seek confirmation the certificate is to be signed [y/n] and then request confirmation that the certificate should be committed [y/n].  Answer [y] in both cases.
+
+Note that this command uses the **ca** (first parameter).  The **ca** parameter tells OpenSSL to use the [ca] section in the **ca.conf** configuration file.
 
 The **database** file previously created in the **ca** directory will now have a record in it that records the time the CA certificate was created, it's serial number and its distinguished name.  The **database** file is just a text file so it can be reviewed using any text editor.
 
