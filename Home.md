@@ -2,5 +2,5 @@
 
 [2. Create and revoke client certificates](2.-Create-and-revoke-client-certificates)
 
-[3. Create a revocation list](2.-Create-a-revocation-list)
+[3. Create a revocation list](3.-Create-a-revocation-list)
 
