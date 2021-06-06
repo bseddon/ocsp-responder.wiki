@@ -10,4 +10,4 @@ This example assumes a directory called 'certification' within which OpenSSL wil
 
 ## CA configuration file
 
-OpenSSL uses configuration files to define parameters and values for various actions.  Many values can be supplied on the command line but this example uses configuration files.  The main configuration file is for the CA itself.
+OpenSSL uses configuration files to define parameters and values for various actions.  Many values can be supplied on the command line but this example uses configuration files.  The [main configuration file](ca.conf) is for the CA itself.
