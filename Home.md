@@ -14,3 +14,6 @@ Below are links to three pages that show how to create a CA and use to create cl
 
 ## Testing the OCSP responder
 
+With a CA available it become possible to verify the OCSP responder code is setup correctly
+
+[4. Test the OCSP Responder](4.-Test-the-OCSP-responder)
