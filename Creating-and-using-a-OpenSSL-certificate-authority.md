@@ -10,4 +10,14 @@ This example assumes a directory called 'certification' within which OpenSSL wil
 
 ## CA configuration file
 
-OpenSSL uses configuration files to define parameters and values for various actions.  Many values can be supplied on the command line but this example uses configuration files.  The [main configuration file](ca.conf) is for the CA itself.
+OpenSSL uses configuration files to define parameters and values for various actions.  Many values can be supplied on the command line but this example uses configuration files.  The [main configuration file](ca.conf) is for the CA itself.  Save the configuration in the page [ca.conf] into a file called 'ca.conf' within the 'certification' directory.
+
+## Create a private key for the certificate authority
+
+All certificates, even self-signed certificates, are signed using a private key so the first task is to create one.  At a command line, change to the 'certification' folder and execute the command:
+
+```
+openssl req -new -newkey rsa:2048 -keyout ./ca/ca.key -out careq.csr -config ./ca.conf
+```
+
+This command will create a private key in 'ca.key' and also create a CSR based on the values specified in the configuration file.
