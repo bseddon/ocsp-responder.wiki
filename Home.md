@@ -6,7 +6,7 @@ There are many ways to create a CA and this wiki provides an example of using [O
 
 Below are links to three pages that show how to create a CA and use to create client certificates:
 
-[1. Creating and-using an OpenSSL Certificate Authority](1.-Creating-and-using-a-OpenSSL-certificate-authority)
+[1. Creating and-using an OpenSSL Certificate Authority](1.-Create-and-use-an-OpenSSL-certificate-authority)
 
 [2. Create and revoke client certificates](2.-Create-and-revoke-client-certificates)
 
