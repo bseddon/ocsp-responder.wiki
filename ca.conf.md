@@ -13,7 +13,7 @@ ocsp_url					= http://example.com/ocsp/	# OCSP responder URL
 [req]
 default_bits					= 2048
 distinguished_name				= req_distinguished_name
-req_extensions					= myca_extensions
+req_extensions					= common_extensions
 prompt						= no
 encrypt_key					= no
 
@@ -35,7 +35,7 @@ serial						= $dir/certserial
 default_days					= 730
 default_md					= sha1
 policy						= myca_policy
-x509_extensions 				= myca_extensions
+x509_extensions 				= common_extensions
 crlnumber					= $dir/crlnumber
 default_crl_days				= 730
 distinguished_name				= req_distinguished_name
@@ -60,15 +60,22 @@ emailAddress					= optional
 organizationName				= supplied
 organizationalUnitName				= optional
 
-[myca_extensions]
-basicConstraints				= CA:true
+[common_extensions]
 subjectKeyIdentifier				= hash
-# authorityKeyIdentifier			= keyid:always
-keyUsage					= digitalSignature,keyEncipherment
-# extendedKeyUsage				= serverAuth
 crlDistributionPoints				= URI:$crl_url
 subjectAltName					= @alt_names
 authorityInfoAccess				= @ocsp_info
+
+[ca_extensions]
+basicConstraints				= CA:true
+# authorityKeyIdentifier			= keyid:always
+keyUsage					= digitalSignature,keyEncipherment
+extendedKeyUsage = serverAuth, clientAuth, codeSigning, emailProtection
+
+[client_extensions]
+extendedKeyUsage = codeSigning, emailProtection
+basicConstraints = CA:FALSE
+keyUsage = nonRepudiation, digitalSignature, keyEncipherment
 
 [alt_names]
 DNS.1						= example.com
