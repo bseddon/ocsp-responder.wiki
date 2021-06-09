@@ -41,5 +41,5 @@ email						= $emailAddress
 [x509_ext]
 basicConstraints                		= CA:FALSE
 keyUsage                       			= critical, nonRepudiation, digitalSignature, keyEncipherment
-extendedKeyUsage                		= critical, clientAuth
+# extendedKeyUsage                		= critical, clientAuth
 ```
