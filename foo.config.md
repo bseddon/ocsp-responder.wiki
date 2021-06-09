@@ -13,7 +13,7 @@ orgName						= Foo client
 default_bits					= 2048
 distinguished_name				= req_distinguished_name
 req_extensions					= v3_req
-x509_extensions					= x509_ext
+# x509_extensions					= x509_ext
 prompt						= no
 encrypt_key					= no
 
@@ -38,8 +38,8 @@ subjectAltName					= @alt_names
 [alt_names]
 email						= $emailAddress
 
-[x509_ext]
-basicConstraints                		= CA:FALSE
-keyUsage                       			= critical, nonRepudiation, digitalSignature, keyEncipherment
-extendedKeyUsage                		= critical, clientAuth
+# [x509_ext]
+# basicConstraints                		= CA:FALSE
+# keyUsage                       			= critical, nonRepudiation, digitalSignature, keyEncipherment
+# extendedKeyUsage                		= critical, clientAuth
 ```
