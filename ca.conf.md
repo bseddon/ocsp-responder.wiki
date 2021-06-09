@@ -61,7 +61,7 @@ organizationName				= supplied
 organizationalUnitName				= optional
 
 [myca_extensions]
-basicConstraints				= CA:false
+basicConstraints				= CA:true
 subjectKeyIdentifier				= hash
 # authorityKeyIdentifier			= keyid:always
 keyUsage					= digitalSignature,keyEncipherment
