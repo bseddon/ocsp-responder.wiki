@@ -70,12 +70,12 @@ authorityInfoAccess				= @ocsp_info
 basicConstraints				= CA:true
 # authorityKeyIdentifier			= keyid:always
 keyUsage					= digitalSignature,keyEncipherment
-extendedKeyUsage = serverAuth, clientAuth, codeSigning, emailProtection
+extendedKeyUsage				= serverAuth, clientAuth, codeSigning, emailProtection
 
 [client_extensions]
-extendedKeyUsage = codeSigning, emailProtection
-basicConstraints = CA:FALSE
-keyUsage = nonRepudiation, digitalSignature, keyEncipherment
+extendedKeyUsage				= codeSigning, emailProtection
+basicConstraints				= CA:FALSE
+keyUsage					= nonRepudiation, digitalSignature, keyEncipherment
 
 [alt_names]
 DNS.1						= example.com
