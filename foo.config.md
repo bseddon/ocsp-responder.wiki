@@ -30,16 +30,16 @@ surname						= FooLastname
 title						= Client Title
 organizationalUnitName				= Head office
 
-#Extensions to add to a certificate request for how it will be used
+# Extensions to add to a certificate request for how it will be used
 [v3_req]
 subjectAltName					= @alt_names
 
-#The other names your server may be connected to as
+# The other names your server may be connected to as
 [alt_names]
 email						= $emailAddress
 
 # [x509_ext]
 # basicConstraints                		= CA:FALSE
-# keyUsage                       			= critical, nonRepudiation, digitalSignature, keyEncipherment
+# keyUsage                       		= critical, nonRepudiation, digitalSignature, keyEncipherment
 # extendedKeyUsage                		= critical, clientAuth
 ```
