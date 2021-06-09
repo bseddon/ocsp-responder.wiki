@@ -67,7 +67,7 @@ subjectAltName					= @alt_names
 authorityInfoAccess				= @ocsp_info
 
 [ca_extensions]
-basicConstraints				= CA:true
+basicConstraints				= CA:true,pathlen:0
 # authorityKeyIdentifier			= keyid:always
 keyUsage					= digitalSignature,keyEncipherment
 extendedKeyUsage				= serverAuth, clientAuth, codeSigning, emailProtection
