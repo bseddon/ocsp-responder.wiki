@@ -1,6 +1,7 @@
 ```
 # Mainly copied from:
 # http://swearingscience.com/2009/01/18/openssl-self-signed-ca/
+# https://superuser.com/questions/738612/openssl-ca-keyusage-extension
 
 ca						= ca				# CA name
 base_url					= http://www.example.com	# CA base URL
