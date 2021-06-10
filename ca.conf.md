@@ -1,5 +1,5 @@
 ```
-# Mainly copied from:
+# Mainly based on:
 # http://swearingscience.com/2009/01/18/openssl-self-signed-ca/
 # https://superuser.com/questions/738612/openssl-ca-keyusage-extension
 
