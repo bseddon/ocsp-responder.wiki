@@ -68,7 +68,7 @@ authorityInfoAccess				= @ocsp_info
 
 [ca_extensions]
 basicConstraints				= CA:true,pathlen:0
-# authorityKeyIdentifier			= keyid:alwa,pathlen:1ys
+# authorityKeyIdentifier			= keyid:always
 keyUsage					= critical, cRLSign, digitalSignature, keyCertSign
 extendedKeyUsage				= serverAuth, clientAuth, codeSigning, emailProtection
 
