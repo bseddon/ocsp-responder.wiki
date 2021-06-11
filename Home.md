@@ -21,3 +21,7 @@ With a CA available it become possible to verify the OCSP responder code is setu
 ## Extending the implementation or create a new CA store
 
 [5. Test the OCSP server with debugging](5.-Test-the-OCSP-server-with-debugging)
+
+## Create a CRL
+
+[6. Create a CRL](6.-Create-a-CRL)
