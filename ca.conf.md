@@ -78,6 +78,7 @@ extendedKeyUsage				= serverAuth, clientAuth, codeSigning, emailProtection
 basicConstraints				= CA:FALSE
 keyUsage					= critical, nonRepudiation, digitalSignature, keyEncipherment
 extendedKeyUsage				= critical, clientAuth
+authorityInfoAccess				= @ocsp_info
 
 [alt_names]
 DNS.1						= example.com
